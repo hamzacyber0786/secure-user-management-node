@@ -1,0 +1,18 @@
+{"level":"info","message":"Security Monitor System started on port 3000"}
+{"level":"info","message":"Security Monitor System started on http://localhost:3000"}
+{"level":"info","message":"Security Monitor System started on http://localhost:3000"}
+{"level":"info","message":"Login attempt received for: hamza@cyber.com"}
+{"level":"info","message":"SUCCESS: Auth token generated for hamza@cyber.com"}
+{"level":"info","message":"Login attempt received for: <script>alert(1)</script>"}
+{"level":"warn","message":"SECURITY ALERT: Blocked malicious input from <script>alert(1)</script>"}
+{"level":"info","message":"Login attempt received for: <script>alert(1)</script> "}
+{"level":"warn","message":"SECURITY ALERT: Blocked malicious input from <script>alert(1)</script> "}
+{"level":"info","message":"Login attempt received for: admin' OR '1'='1 "}
+{"level":"warn","message":"SECURITY ALERT: Blocked malicious input from admin' OR '1'='1 "}
+{"level":"info","message":"Login attempt received for: admin' OR '1'='1 "}
+{"level":"warn","message":"SECURITY ALERT: Blocked malicious input from admin' OR '1'='1 "}
+{"level":"info","message":"Login attempt received for: <script>alert(1)</script>"}
+{"level":"warn","message":"SECURITY ALERT: Blocked malicious input from <script>alert(1)</script>"}
+{"level":"info","message":"Login attempt received for: hamza@cyber.com"}
+{"level":"info","message":"SUCCESS: Auth token generated for hamza@cyber.com"}
+{"level":"info","message":"Security Monitor System started on http://localhost:3000"}
